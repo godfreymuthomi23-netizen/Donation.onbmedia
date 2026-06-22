@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support ONB Media Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.8);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+height:60px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:120px 20px;
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
+url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.hero img{
+width:220px;
+margin-bottom:25px;
+}
+
+.hero h1{
+font-size:4rem;
+background:linear-gradient(to right,#ffcc00,#ff7700);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.2rem;
+line-height:1.9;
+color:#d0d0d0;
+margin-bottom:35px;
+}
+
+.btn{
+padding:16px 40px;
+background:linear-gradient(45deg,#ff9900,#ff5500);
+border:none;
+border-radius:50px;
+color:white;
+font-size:1.1rem;
+cursor:pointer;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+section{
+padding:100px 10%;
+}
+
+.title{
+font-size:2.5rem;
+margin-bottom:25px;
+text-align:center;
+color:#ffb400;
+}
+
+.story{
+max-width:1000px;
+margin:auto;
+text-align:center;
+line-height:2;
+font-size:1.1rem;
+color:#cccccc;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:50px;
+}
+
+.card{
+background:#111;
+padding:30px;
+border-radius:20px;
+border:1px solid #222;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#ffb400;
+margin-bottom:15px;
+}
+
+.donate-box{
+background:linear-gradient(135deg,#111,#1b1b1b);
+padding:50px;
+border-radius:25px;
+text-align:center;
+max-width:900px;
+margin:auto;
+}
+
+.number{
+font-size:2rem;
+font-weight:800;
+color:#00ff88;
+margin:25px 0;
+}
+
+.goal{
+margin-top:40px;
+}
+
+.progress{
+width:100%;
+height:25px;
+background:#222;
+border-radius:50px;
+overflow:hidden;
+margin-top:15px;
+}
+
+.progress-fill{
+width:15%;
+height:100%;
+background:linear-gradient(to right,#00ff88,#ffb400);
+}
+
+footer{
+background:#000;
+padding:40px;
+text-align:center;
+color:#888;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="logo.png" class="logo">
+<nav>
+<a href="#vision">Vision</a>
+<a href="#equipment">Studio</a>
+<a href="#donate">Donate</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<img src="logo.png">
+
+<h1>Build The Future Of ONB Media</h1>
+
+<p>
+Every great story begins with a dream.
+ONB Media is on a mission to build a modern film,
+news and content creation studio that empowers
+young creatives and gives powerful stories a voice.
+Your support brings this vision closer to reality.
+</p>
+
+<a href="#donate">
+<button class="btn">
+Support The Studio
+</button>
+</a>
+
+</div>
+
+</section>
+
+<section id="vision">
+
+<h2 class="title">Our Vision</h2>
+
+<p class="story">
+ONB Media was founded by Godfrey with a simple mission:
+to tell meaningful stories through film, journalism,
+documentaries and digital content. We are building a
+professional creative studio where ideas become
+impactful productions. Every contribution helps
+purchase equipment, improve production quality and
+create opportunities for future storytellers.
+</p>
+
+</section>
+
+<section id="equipment">
+
+<h2 class="title">What Donations Will Help Buy</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📷 Cameras</h3>
+<p>Professional cameras for cinematic productions.</p>
+</div>
+
+<div class="card">
+<h3>💡 Studio Lighting</h3>
+<p>Modern lighting systems for quality visuals.</p>
+</div>
+
+<div class="card">
+<h3>🎙 Audio Equipment</h3>
+<p>Microphones and sound gear for clear recordings.</p>
+</div>
+
+<div class="card">
+<h3>💻 Editing Suite</h3>
+<p>Powerful computers and software for production.</p>
+</div>
+
+<div class="card">
+<h3>🎬 Studio Setup</h3>
+<p>Professional filming environment for ONB Media.</p>
+</div>
+
+<div class="card">
+<h3>🌍 Community Projects</h3>
+<p>Supporting documentaries and youth storytelling.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="donate">
+
+<h2 class="title">Support ONB Media</h2>
+
+<div class="donate-box">
+
+<h3>Donate Via M-Pesa</h3>
+
+<div class="number">
+0117269158
+</div>
+
+<p>
+Send Money → Enter Number →
+Choose Amount → Enter PIN
+</p>
+
+<br><br>
+
+<button class="btn" onclick="copyNumber()">
+Copy M-Pesa Number
+</button>
+
+<div class="goal">
+
+<h3>Studio Fund Progress</h3>
+
+<div class="progress">
+<div class="progress-fill"></div>
+</div>
+
+<p style="margin-top:15px;">
+Current Goal: KSh 500,000
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>ONB MEDIA</h3>
+
+<p>
+Creating Stories. Inspiring Communities. Building The Future.
+</p>
+
+<p style="margin-top:10px;">
+© 2026 ONB Media | Founded by Godfrey
+</p>
+
+</footer>
+
+<script>
+
+function copyNumber(){
+
+navigator.clipboard.writeText("0117269158");
+
+alert(
+"M-Pesa Number Copied!\n\n0117269158\n\nThank you for supporting ONB Media."
+);
+
+}
+
+</script>
+
+</body>
+</html>
